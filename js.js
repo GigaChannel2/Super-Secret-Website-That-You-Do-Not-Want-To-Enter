@@ -2,6 +2,7 @@
 let params = new URLSearchParams(location.search);
 let lib = params.get("q");
 
+let container = document.getElementById("container");
 let password = document.getElementById("tbox");
 let txt = document.getElementById("txt");
 let but = document.getElementById("but")
@@ -174,8 +175,14 @@ function submit() {
         //     // code 130
         //     goTo("memories_hall.html");
         //     break;
+        case "cghaspoqwelaspcjqpwir":
+            textCh("What the fuck are you saying?")
+            break;
+        case "gaster":
+            execute_gaster_laugh_stuff();
+            break;
         case "title":
-            goTo("title")
+            goTo("title");
             break;
         case "vrkgyk jutz":
             jutz();
@@ -648,6 +655,21 @@ function submit() {
             goTo("https://youtu.be/4e2XnoNEsdE?si=9h4i9rQDsN2VY22z&t=96");
             break;
     }
+}
+
+function execute_gaster_laugh_stuff() {
+    let bob = document.getElementById("bob");
+    let big_g_laugh = new Audio("abc_123_a.ogg");
+    big_g_laugh.play();
+    container.style.display = "none";
+    bob.style.display = "block";
+    setInterval(()=>{
+        bob.textContent += "HA";
+    }, 10);
+    setTimeout(()=>{
+        big_g_laugh.volume = 0;
+        location.reload();
+    }, 2450);
 }
 
 function whitespace() {

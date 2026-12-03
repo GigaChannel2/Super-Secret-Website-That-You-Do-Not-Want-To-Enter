@@ -6,6 +6,12 @@
   font-weight: normal;
 }
 
+
+@font-face {
+    font-family: "8bit";
+    src: url(fonts/8bitOperatorPlus-Bold.ttf);
+}
+
 body {
   background-color: #000000;
   transition: opacity 1s ease;
@@ -16,6 +22,18 @@ body {
   transition:
   opacity 1s ease,
   background-color 2s ease;
+}
+
+#bob {
+  color: white;
+  display: none;
+  font-size: 5vw;
+  font-family: "8bit";
+  padding-left: 25px;
+  max-width: 90vw;
+  overflow-wrap: anywhere;
+  position: fixed;
+  user-select: none;
 }
 
 button {
